@@ -100,46 +100,9 @@ noshow-prediction-service/
         └── ci.yml
 ```
 
-## 7. Installation and Execution
 
-### Step 1: Clone the repository
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd noshow-prediction-service
-```
-https://github.com/sarathadevi0724-gif
-
-### Step 2: Install dependencies
-
-```bash
-pip install -r requirements.txt
-pip install pytest httpx
-```
-
-### Step 3: Start the FastAPI service
-
-```bash
-uvicorn app:app --reload
-```
-
-API documentation:
-
-http://localhost:8000/docs
-
-### Step 4: Start the Streamlit application
-
-Open another terminal and run:
-
-```bash
-streamlit run streamlit_app.py
-```
-
-Application URL:
-
-http://localhost:8501
-
-## 8. Docker Deployment
+## 7. Docker Deployment
 
 Build and start the application:
 
@@ -158,8 +121,7 @@ Stop the containers:
 ```bash
 docker compose down
 ```
-
-## 9. Testing
+## 8. Testing
 
 Run the automated tests:
 
@@ -174,23 +136,7 @@ The tests cover:
 - Invalid age validation
 - Invalid appointment date validation
 
-## 10. Continuous Integration
-
-GitHub Actions automatically executes the test suite when code is pushed or a pull request is created for the main or master branch.
-
-Workflow location:
-
-`.github/workflows/ci.yml`
-
-## 11. Limitations
-
-- Predictions are estimates and are not guarantees of patient attendance.
-- Model performance depends on the training dataset.
-- The model should be evaluated periodically using new data.
-- The application is a decision-support tool and does not replace clinic staff decisions.
-- The original dataset must be available in the project root when retraining the model, using the filename expected by `train.py`.
-
-## 12. Deliverables
+## 9. Deliverables
 
 - Python model training pipeline
 - Saved machine learning model
