@@ -7,8 +7,12 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
 
-# Load trained model
-model = joblib.load("models/noshow_model.pkl")
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+MODEL_PATH = BASE_DIR / "models" / "noshow_model.pkl"
+
+model = joblib.load(MODEL_PATH)
 
 
 app = FastAPI(
