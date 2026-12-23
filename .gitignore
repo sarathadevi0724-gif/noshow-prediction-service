@@ -1,0 +1,26 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Logs
+*.log
+
+# Backup ZIP files
+*.zip
+
+# Local configuration and secrets
+.config/
+ngrok.yml
+
+# Environment secrets
+.env
+.env.*
+
+# IDE files
+.vscode/
+.idea/

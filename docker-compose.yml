@@ -1,0 +1,19 @@
+
+services:
+  api:
+    build: .
+    container_name: noshow_api
+    command: uvicorn app:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+
+  web:
+    build: .
+    container_name: noshow_streamlit
+    command: streamlit run streamlit_app.py --server.address 0.0.0.0 --server.port 8501
+    environment:
+      - API_URL=http://api:8000
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
